@@ -1,0 +1,29 @@
+.contenedor_princial_contenido{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: solid 1px grey;
+    border-radius: 20px;
+}
+
+.contenedor_princial_contenido > img{
+    width: 60px;
+    margin: 10px 0px;
+}
+
+.contenedor_princial_contenido > h1{
+    text-align: center;
+}
+
+.btn_princial_contenido{
+    background-color: #03A9F4;
+    font-size: 18px;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    margin: 10px 0px;
+}

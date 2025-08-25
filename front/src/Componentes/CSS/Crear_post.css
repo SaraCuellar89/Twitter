@@ -1,0 +1,68 @@
+.contenedor_crear{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.caja_crear{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 20px;
+    border: solid 1px grey;
+}
+
+.caja_crear > p{
+    font-size: 18px;
+}
+
+.caja_crear > div{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.caja_crear > div > p{
+    font-size: 25px;
+}
+
+.caja_crear > div > button{
+    font-size: 20px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    background-color: #03A9F4;
+    padding: 10px 20px;
+}
+
+.formulario_crear{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.formulario_crear > input{
+    width: 90%;
+    height: 20vh;
+    font-size: 18px;
+    justify-content: start;
+    align-items: start;
+    outline: none;
+}
+
+.formulario_crear > button{
+    font-size: 20px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    background-color: #03A9F4;
+    padding: 10px 20px;
+    margin: 20px 0px 0px 0px;
+    cursor: pointer;
+}

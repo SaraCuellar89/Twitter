@@ -1,0 +1,13 @@
+.btn_regresar{
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+    background-color: rgba(43, 43, 43, 0.7);
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.img_flecha{
+    transform: scaleX(-1);
+    width: 50px;
+}

@@ -1,0 +1,18 @@
+.contenedor_btn_crear{
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #03A9F4;
+    padding: 20px;
+    border-radius: 50%;
+    bottom: 10px;
+    right: 10px;
+}
+
+.img_btn_crear{
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
